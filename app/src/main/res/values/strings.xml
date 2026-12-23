@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Pari Boutique</string>
+    <string name="brand_full_name">PARI BOUTIQUE NEEMUCH</string>
+    <string name="brand_tagline">Your Style, Your Choice, Your Perfect Fit.</string>
+    <string name="brand_founder">Founded by Pinki Chouhan</string>
+    <string name="brand_address">Moolchand Marg, Neemuch, Madhya Pradesh</string>
+    <string name="brand_whatsapp">9406869201</string>
+    <string name="brand_instagram">@PARI_BOUTIQUE_NEEMUCH_01</string>
+    <string name="brand_maps_url">https://maps.app.goo.gl/FqxzSdEF3Rar3o7z5?g_st=ac</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_shop">Designs</string>
+    <string name="nav_stylist">ANANYA</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_contact">More</string>
+    <string name="cd_brand_logo">Pari Boutique Neemuch logo</string>
+    <string name="cd_wishlist_toggle">Save design</string>
+    <string name="cd_search">Search dress designs</string>
+    <string name="cd_whatsapp">Inquire on WhatsApp</string>
+    <string name="cd_back">Navigate back</string>
+</resources>

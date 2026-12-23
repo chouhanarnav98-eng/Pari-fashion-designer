@@ -1,0 +1,6 @@
+{
+  "name": "Pari Boutique",
+  "description": "Royal Midnight Navy, Warm Cream & Champagne Gold dress design lookbook and photo listing app for PARI BOUTIQUE NEEMUCH (Founder: Pinki Chouhan, Moolchand Marg, Neemuch, MP) with 12 dress categories, multi-photo gallery, saved looks, WhatsApp design inquiries (9406869201), ANANYA style guide, Instagram showcase, reviews, and passcode-protected Design Listing Portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
